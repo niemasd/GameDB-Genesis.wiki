@@ -1,4 +1,3 @@
-Welcome to the GameDB-Genesis wiki!
 # Memory Map
 
 |   Start  |    End   | Label                     |
